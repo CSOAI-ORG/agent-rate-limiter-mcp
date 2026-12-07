@@ -1,4 +1,3 @@
-[![MCP Scorecard: 90/100](https://img.shields.io/badge/proofof.ai-90%2F100-5b21b6)](https://proofof.ai/scorecard/agent-rate-limiter-mcp.html)
 
 # Agent Rate Limiter MCP
 
@@ -101,9 +100,6 @@ Each tier above the free self-host adds HMAC-signed attestations verifiable at
 buyers can deploy without vendor-lock-in objections.
 
 <!-- mcp-name: io.github.CSOAI-ORG/agent-rate-limiter-mcp -->
-
-
-
 
 ## Configuration
 
